@@ -1,0 +1,6 @@
+kind: wasmer.io/App.v0
+name: company-profile
+owner: ibnuabdillah-dev
+volumes:
+  - name: uploads
+    mount: /app/public/storage
