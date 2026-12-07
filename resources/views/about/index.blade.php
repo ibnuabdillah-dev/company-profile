@@ -140,8 +140,6 @@
     </div>
 </section>
 
-
-{{-- TIGA PILAR UTAMA --}}
 <section class="section">
     <div class="container">
 
